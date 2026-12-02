@@ -1,6 +1,5 @@
 import { defineConfig, devices } from "@playwright/test";
 import dotenv from "dotenv";
-import { title } from "node:process";
 
 /**
  * Read environment variables from file.

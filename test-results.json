@@ -198,7 +198,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3554,
+                  "duration": 3203,
                   "errors": [],
                   "stdout": [
                     {
@@ -208,13 +208,13 @@
                       "text": "Product Price: $29.99\n"
                     },
                     {
-                      "text": "First Name: Oda\n"
+                      "text": "First Name: Stone\n"
                     },
                     {
-                      "text": "Last Name: Stiedemann-DuBuque\n"
+                      "text": "Last Name: Kuvalis\n"
                     },
                     {
-                      "text": "Postal Code: 85492\n"
+                      "text": "Postal Code: 97189\n"
                     }
                   ],
                   "stderr": [],
@@ -222,38 +222,38 @@
                   "steps": [
                     {
                       "title": "GIVEN User is on product list page",
-                      "duration": 11
+                      "duration": 15
                     },
                     {
                       "title": "WHEN User add product to cart",
-                      "duration": 64
+                      "duration": 79
                     },
                     {
                       "title": "AND User click checkout button",
-                      "duration": 36
+                      "duration": 33
                     },
                     {
                       "title": "AND User input checkout information",
-                      "duration": 29
+                      "duration": 25
                     },
                     {
                       "title": "AND User click continue button",
-                      "duration": 22
+                      "duration": 27
                     },
                     {
                       "title": "AND User verify checkout overview",
-                      "duration": 12
+                      "duration": 16
                     },
                     {
                       "title": "AND User finish checkout",
-                      "duration": 20
+                      "duration": 17
                     },
                     {
                       "title": "AND User is on finish checkout page",
-                      "duration": 8
+                      "duration": 9
                     }
                   ],
-                  "startTime": "2026-12-02T02:49:33.992Z",
+                  "startTime": "2026-12-02T04:41:38.503Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -263,7 +263,7 @@
           ],
           "id": "85d1357294a106dff78a-b5e3f9aef46fa8b2b08d",
           "file": "order.spec.ts",
-          "line": 37,
+          "line": 26,
           "column": 7
         },
         {
@@ -284,7 +284,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4015,
+                  "duration": 3128,
                   "errors": [],
                   "stdout": [
                     {
@@ -294,13 +294,13 @@
                       "text": "Product Price: $7.99\n"
                     },
                     {
-                      "text": "First Name: Emil\n"
+                      "text": "First Name: Audie\n"
                     },
                     {
-                      "text": "Last Name: Lueilwitz\n"
+                      "text": "Last Name: VonRueden-Gislason\n"
                     },
                     {
-                      "text": "Postal Code: 05234\n"
+                      "text": "Postal Code: 79463\n"
                     }
                   ],
                   "stderr": [],
@@ -312,34 +312,34 @@
                     },
                     {
                       "title": "WHEN User add product to cart",
-                      "duration": 70
+                      "duration": 138
                     },
                     {
                       "title": "AND User click checkout button",
-                      "duration": 39
+                      "duration": 34
                     },
                     {
                       "title": "AND User input checkout information",
-                      "duration": 23
-                    },
-                    {
-                      "title": "AND User click continue button",
-                      "duration": 20
-                    },
-                    {
-                      "title": "AND User verify checkout overview",
-                      "duration": 13
-                    },
-                    {
-                      "title": "AND User finish checkout",
                       "duration": 21
                     },
                     {
+                      "title": "AND User click continue button",
+                      "duration": 25
+                    },
+                    {
+                      "title": "AND User verify checkout overview",
+                      "duration": 10
+                    },
+                    {
+                      "title": "AND User finish checkout",
+                      "duration": 23
+                    },
+                    {
                       "title": "AND User is on finish checkout page",
-                      "duration": 8
+                      "duration": 12
                     }
                   ],
-                  "startTime": "2026-12-02T02:49:38.816Z",
+                  "startTime": "2026-12-02T04:41:45.162Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -349,7 +349,7 @@
           ],
           "id": "85d1357294a106dff78a-af1364a0bd0de39ba220",
           "file": "order.spec.ts",
-          "line": 37,
+          "line": 26,
           "column": 7
         },
         {
@@ -370,7 +370,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3915,
+                  "duration": 2527,
                   "errors": [],
                   "stdout": [
                     {
@@ -380,13 +380,13 @@
                       "text": "Product Price: $29.99\n"
                     },
                     {
-                      "text": "First Name: Jessy\n"
+                      "text": "First Name: Lucy\n"
                     },
                     {
-                      "text": "Last Name: Jast\n"
+                      "text": "Last Name: Wolff\n"
                     },
                     {
-                      "text": "Postal Code: 74572\n"
+                      "text": "Postal Code: 16720\n"
                     }
                   ],
                   "stderr": [],
@@ -394,23 +394,23 @@
                   "steps": [
                     {
                       "title": "GIVEN User is on product list page",
-                      "duration": 11
+                      "duration": 7
                     },
                     {
                       "title": "WHEN User add product to cart",
-                      "duration": 244,
+                      "duration": 240,
                       "steps": [
                         {
                           "title": "AND User click checkout button",
-                          "duration": 33
+                          "duration": 31
                         },
                         {
                           "title": "AND User input checkout information",
-                          "duration": 21
+                          "duration": 19
                         },
                         {
                           "title": "AND User click continue button",
-                          "duration": 27
+                          "duration": 22
                         },
                         {
                           "title": "AND User verify checkout overview",
@@ -418,16 +418,16 @@
                         },
                         {
                           "title": "AND User finish checkout",
-                          "duration": 22
+                          "duration": 23
                         },
                         {
                           "title": "AND User is on finish checkout page",
-                          "duration": 10
+                          "duration": 8
                         }
                       ]
                     }
                   ],
-                  "startTime": "2026-12-02T02:49:42.838Z",
+                  "startTime": "2026-12-02T04:41:48.297Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -437,7 +437,7 @@
           ],
           "id": "85d1357294a106dff78a-505f2de72a65f84b6153",
           "file": "order.spec.ts",
-          "line": 94,
+          "line": 78,
           "column": 7
         },
         {
@@ -458,26 +458,26 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3532,
+                  "duration": 2531,
                   "errors": [],
                   "stdout": [
                     {
-                      "text": "Product Name di list 2: Sauce Labs Onesie\n"
+                      "text": "Product Name di list 2: Sauce Labs Bike Light\n"
                     },
                     {
-                      "text": "Product Name: Sauce Labs Onesie\n"
+                      "text": "Product Name: Sauce Labs Bike Light\n"
                     },
                     {
-                      "text": "Product Price: $7.99\n"
+                      "text": "Product Price: $9.99\n"
                     },
                     {
-                      "text": "First Name: Phyllis\n"
+                      "text": "First Name: Susana\n"
                     },
                     {
-                      "text": "Last Name: Casper\n"
+                      "text": "Last Name: Keeling\n"
                     },
                     {
-                      "text": "Postal Code: 34615\n"
+                      "text": "Postal Code: 92092\n"
                     }
                   ],
                   "stderr": [],
@@ -489,27 +489,27 @@
                     },
                     {
                       "title": "WHEN User add product to cart",
-                      "duration": 239,
+                      "duration": 248,
                       "steps": [
                         {
                           "title": "AND User click checkout button",
-                          "duration": 34
+                          "duration": 44
                         },
                         {
                           "title": "AND User input checkout information",
-                          "duration": 26
+                          "duration": 21
                         },
                         {
                           "title": "AND User click continue button",
-                          "duration": 26
+                          "duration": 24
                         },
                         {
                           "title": "AND User verify checkout overview",
-                          "duration": 12
+                          "duration": 15
                         },
                         {
                           "title": "AND User finish checkout",
-                          "duration": 21
+                          "duration": 17
                         },
                         {
                           "title": "AND User is on finish checkout page",
@@ -518,7 +518,7 @@
                       ]
                     }
                   ],
-                  "startTime": "2026-12-02T02:49:46.759Z",
+                  "startTime": "2026-12-02T04:41:50.832Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -528,7 +528,7 @@
           ],
           "id": "85d1357294a106dff78a-1cb6bc68a776a6cf1afd",
           "file": "order.spec.ts",
-          "line": 94,
+          "line": 78,
           "column": 7
         }
       ]
@@ -536,8 +536,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-02T02:49:33.519Z",
-    "duration": 17130.655000000002,
+    "startTime": "2026-12-02T04:41:37.965Z",
+    "duration": 15694.698,
     "expected": 4,
     "skipped": 0,
     "unexpected": 0,
